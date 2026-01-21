@@ -1,0 +1,7 @@
+{
+  "name": "FinHub Pro - High CPC Financial & Professional Tools",
+  "description": "A comprehensive portal featuring financial calculators, insurance estimators, legal guides, and professional advice powered by AI. Optimized for high-CPC niches and mobile performance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
