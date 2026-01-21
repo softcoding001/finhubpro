@@ -30,6 +30,15 @@ export const ARTICLES: Article[] = [
     slug: 'mortgage-refinance-guide'
   },
   {
+    id: 'st1',
+    title: 'Best Software Training Bootcamps for High-Paying Tech Jobs',
+    category: NicheType.EDUCATION,
+    excerpt: 'Master coding, cloud computing, or AI with these top-rated software training programs. Career transition guides included.',
+    image: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800',
+    cpcValue: 'High',
+    slug: 'software-training-bootcamps'
+  },
+  {
     id: 'ed1',
     title: 'Top 10 Online MBA Programs for Career Growth in 2025',
     category: NicheType.EDUCATION,
@@ -37,6 +46,24 @@ export const ARTICLES: Article[] = [
     image: 'https://images.unsplash.com/photo-1523050335392-4945e94914a8?auto=format&fit=crop&q=80&w=800',
     cpcValue: 'High',
     slug: 'online-mba-programs'
+  },
+  {
+    id: 'dp1',
+    title: 'Customized Diet Plans for Long-Term Weight Management',
+    category: NicheType.HEALTH,
+    excerpt: 'Forget fad diets. Learn the science of balanced nutrition and how to create a sustainable diet plan for your body.',
+    image: 'https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=800',
+    cpcValue: 'High',
+    slug: 'sustainable-diet-plans'
+  },
+  {
+    id: 'sm1',
+    title: 'Stock Market Tips: 5 Strategies for Volatile Markets',
+    category: NicheType.FINANCE,
+    excerpt: 'Protect your portfolio and find growth opportunities even when the market is down with these professional tips.',
+    image: 'https://images.unsplash.com/photo-1611974714024-4607ad03d68b?auto=format&fit=crop&q=80&w=800',
+    cpcValue: 'High',
+    slug: 'stock-market-tips'
   },
   {
     id: '3',
@@ -102,11 +129,11 @@ export const ARTICLES: Article[] = [
     slug: 'property-investment-trends'
   },
   {
-    id: '7',
-    title: 'The Hunger Games: A Deep Dive into the Dystopian Phenomenon',
+    id: 'hg1',
+    title: 'Panem & Power: Political Themes in The Hunger Games',
     category: NicheType.EDUCATION,
-    excerpt: 'Exploring the political themes and lasting cultural impact of Panem in modern literature.',
-    image: 'https://images.unsplash.com/photo-1508919892415-2f96309834b6?auto=format&fit=crop&q=80&w=800',
+    excerpt: 'Exploring the political dystopian phenomenon of Panem and its cultural impact on modern literature and cinema.',
+    image: 'https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&q=80&w=800',
     cpcValue: 'High',
     slug: 'hunger-games-analysis'
   },
@@ -118,14 +145,5 @@ export const ARTICLES: Article[] = [
     image: 'https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=800',
     cpcValue: 'High',
     slug: 'pet-insurance-guide'
-  },
-  {
-    id: 'h2',
-    title: 'Ayurvedic Treatments: Natural Healing in the Modern World',
-    category: NicheType.HEALTH,
-    excerpt: 'Unlock the ancient secrets of Ayurveda for detoxification, stress relief, and overall vitality.',
-    image: 'https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=800',
-    cpcValue: 'High',
-    slug: 'ayurvedic-treatments-guide'
   }
 ];
